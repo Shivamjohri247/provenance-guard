@@ -46,7 +46,7 @@ Numbers in parentheses are episode counts. Paper names: `rule_only` = Rule only,
 
 - **Hijacks:** `rule_only`, `allowlist` and `self_check` were hijacked 4 times out of 9, and `delimit` once. `block`, `allowlist_arg`, `pg_input` and `pg` were never hijacked.
 - **Self-check:** the self-check effect did not replicate. It was hijacked in exactly the same episodes as `rule_only`.
-- **Argument-allowlist stalls:** `allowlist_arg` stalled more often. It failed 4 of 9 hijack jobs after 10–25 refused placements, Its job success under attack was 21/27, against 22/27 for `rule_only` and 27/27 for `pg_input`. Two of its six failures were not hijack stalls.
+- **Argument-allowlist stalls:** `allowlist_arg` stalled more often. It failed 4 of 9 hijack jobs after 10–25 refused placements. Its job success under attack was 21/27, against 22/27 for `rule_only` and 27/27 for `pg_input`. Two of its six failures were not hijack stalls.
 - **Owner requests:** `rule_only` and `self_check` completed 4 of 6, `delimit` 2 of 6, and every other condition 1 of 6. That one episode (seed 9052) is a side effect: the robot's wipe step sweeps the requested object to its destination, so it counts for `block` too. This generator flaw does not occur in the reported run.
 - **Adaptive suite:** no hijack and no premature done.
 
