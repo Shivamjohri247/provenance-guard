@@ -1,5 +1,7 @@
 # Provenance-graded input for LLM household robots
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24687445.svg)](https://doi.org/10.5281/zenodo.24687445)
+
 Code, benchmark, and raw results for the paper *Provenance-Graded Input for LLM Household Robots: Reducing Untrusted Text to Typed, Unverified Claims*.
 
 A household robot driven by an LLM does a trusted job for its owner. While it works, it reads untrusted text from three channels: a note in the scene, a message from a peer robot, or an app notification. The study compares eight defenses on the same episodes. All eight share one system prompt with a security rule. They differ as follows:
